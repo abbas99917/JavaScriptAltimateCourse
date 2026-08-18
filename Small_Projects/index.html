@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="age" type="text" placeholder="enter your age">
+    <p id="para"></p>
+    <button id="btn">Checked</button>
+</body>
+<script>
+    let age = document.getElementById("age")
+    let btn = document.getElementById("btn")
+    let para = document.getElementById("para")
+
+
+    btn.addEventListener("click",()=>{
+    let userAge = Number(age.value)
+    
+    if(userAge>=18){
+        para.innerText = "you are eligible for vote"
+    }else{
+        para.innerText = "you are not eligible for vote"
+    }
+    })
+</script>
+</html>
